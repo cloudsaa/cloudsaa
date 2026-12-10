@@ -24,7 +24,7 @@ sine waves, WAV files, filters, effects and a small mixer.
 ## Languages & Tools
 
 **Languages:**  
-[![My Skills](https://skillicons.dev/icons?i=c,cs,py,java,cpp, sql)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cs,py,java,cpp)](https://skillicons.dev)
 
 **Web Development:**  
 [![My Skills](https://skillicons.dev/icons?i=html,css,tailwind)](https://skillicons.dev)
