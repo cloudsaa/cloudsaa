@@ -1,4 +1,4 @@
-# Hi, I'm Liv
+
 
 Computer Engineering student at the Polytechnic University of Tirana
 (Double Diploma with University of Technology of Compiègne),
@@ -16,7 +16,7 @@ Computer Engineering student at the Polytechnic University of Tirana
 
 ## Currently building
 
-🎵 **Audio filters & a mini DAW in C**, learning how sound works from the ground up:
+**Audio filters & a mini DAW in C**, learning how sound works from the ground up:
 sine waves, WAV files, filters, effects and a small mixer.
 
 - [sine-wav](https://github.com/cloudsaa/Sine-wav-file-with-C): generates a 440 Hz sine wave and writes a WAV file by hand
@@ -24,7 +24,7 @@ sine waves, WAV files, filters, effects and a small mixer.
 ## Languages & Tools
 
 **Languages:**  
-[![My Skills](https://skillicons.dev/icons?i=c,cs,py,java,cpp)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cs,py,java,cpp, sql)](https://skillicons.dev)
 
 **Web Development:**  
 [![My Skills](https://skillicons.dev/icons?i=html,css,tailwind)](https://skillicons.dev)
